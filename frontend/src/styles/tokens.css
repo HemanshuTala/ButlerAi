@@ -1,0 +1,12 @@
+:root {
+  --bg-canvas: #f6f4ef;
+  --bg-surface: #ffffff;
+  --bg-muted: #efeee8;
+  --text-primary: #202923;
+  --text-secondary: #777c75;
+  --accent-primary: #637b65;
+  --accent-primary-hover: #526854;
+  --accent-attention: #c47c5b;
+  --border-subtle: #e5e3dc;
+  --border-strong: #d3d0c7;
+}
